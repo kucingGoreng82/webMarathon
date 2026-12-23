@@ -1,0 +1,431 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    background: transparent;
+}
+
+/* LOGO */
+
+.logo-img img {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin-top: 2px;
+}
+
+/* NAVIGATION */
+
+.nav-ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+
+    list-style: none;
+}
+
+.nav-ul li a {
+    text-decoration: none;
+
+    color: rgb(6, 7, 45);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.nav-ul li a:hover {
+    /* color: #FACC15; */
+    color: #ba0909;
+}
+
+/* REGISTER BUTTON */
+
+.nav-ul li .register-btn {
+    background: #ba0909;
+    color: #171717;
+
+    padding: 12px 20px;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.nav-ul li .register-btn:hover {
+    background: white;
+    color: #171717;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+    /* background-image: url('../assets/images/banner.jpg'); */
+    background-size: cover;
+    background-position: center;
+}
+
+/* COUNTDOWN CONTAINER */
+.countdown-container {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+    text-align: center;
+
+    color: black;
+}
+
+.countdown-container h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+.countdown-container > p {
+    font-size: 18px;
+    letter-spacing: 4px;
+
+    margin-bottom: 30px;
+}
+
+/* COUNTDOWN */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.countdown-item {
+    width: 120px;
+
+    padding: 20px 10px;
+
+    background: rgba(0, 0, 0, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    border-radius: 8px;
+}
+
+.countdown-item span {
+    display: block;
+
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.countdown-item p {
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    margin-top: 8px;
+}
+
+/* COUNTDOWN CONTAINER */
+.countdown-container {
+    position: absolute;
+
+    top: 55%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+    padding: 0 20px;
+
+    text-align: center;
+    color: black;
+
+    z-index: 1;
+}
+
+/* LOGO DI ATAS COUNTDOWN */
+.banner-logo {
+    display: block;
+    width: 200px;
+    max-width: 40%;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+/* ABOUT EVENT */
+.about-section {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* RACE CATEGORY */
+.race-category-section {
+    padding: 80px 7%;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.category-card {
+    width: 250px;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* EVENT LOCATION */
+.location-section {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+/* SPONSORS */
+.sponsors-section {
+    padding: 80px 7%;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.footer {
+    background: #101820;
+    color: white;
+    padding: 60px 7% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+    gap: 40px;
+    padding-bottom: 10px;
+}
+
+.footer h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.footer-brand img {
+    width: 150px;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p,
+.footer-contact p {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #FACC15;
+}
+
+.footer-socialMedia a {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.footer-socialMedia li {
+    list-style: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid #334155;
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo-img img {
+        width: 120px;
+    }
+
+    .nav-ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-ul li a {
+        font-size: 11px;
+    }
+
+    .nav-ul li .register-btn {
+        padding: 9px 15px;
+    }
+
+    .countdown-container h1 {
+        font-size: 28px;
+    }
+
+    .countdown-container > p {
+        font-size: 12px;
+    }
+
+    .countdown {
+        gap: 8px;
+        padding: 0 12px;
+    }
+
+    .countdown-item {
+        width: 80px;
+        padding: 15px 5px;
+    }
+
+    .countdown-item span {
+        font-size: 28px;
+    }
+
+    .countdown-item p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: auto;
+        padding: 15px 5%;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo-img img {
+        width: 100px;
+    }
+
+    .nav-ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-ul li a {
+        font-size: 11px;
+    }
+
+    .nav-ul li .register-btn {
+        padding: 9px 13px;
+    }
+
+    .countdown-container {
+        top: 60%;
+    }
+
+    .banner-logo {
+        width: 120px;
+    }
+
+    .countdown-container h1 {
+        font-size: 28px;
+    }
+
+    .countdown-container > p {
+        font-size: 12px;
+    }
+
+    .countdown {
+        gap: 8px;
+        padding: 0 12px;
+    }
+
+    .countdown-item {
+        width: 80px;
+        padding: 15px 5px;
+    }
+
+    .countdown-item span {
+        font-size: 28px;
+    }
+
+    .countdown-item p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
